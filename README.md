@@ -1,2 +1,2 @@
 # cwt-cli-sample
-CLI sample project used to generate CBOR web tokens
+CLI sample project used to generate CBOR web tokens.
